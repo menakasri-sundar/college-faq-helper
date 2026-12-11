@@ -1,0 +1,13 @@
+Day 6 - Image Classification
+
+Class 1: Pen
+Class 2: Book
+
+Training images:
+Pen: 30
+Book: 30
+
+Testing images: 10
+Correct predictions: 8
+Wrong predictions: 2
+Score: 8 / 10
