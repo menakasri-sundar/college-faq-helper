@@ -22,10 +22,10 @@
 
         <button type="submit">Ask</button>
     </form>
-
-    {% if question %}
+    {% if answer %}
     <section class="reply">
-        <p>You asked: {{ question }}</p>
+        <h2>Gemini's Answer</h2>
+        <p>{{ answer }}</p>
     </section>
     {% endif %}
 
