@@ -34,11 +34,7 @@ input {
 }
 
 button {
-    background-image: url("/static/ask-button2.png");
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-color: 232332749;
+    background-color: #17406b;
     border: none;
     color: white;
     font-size: 16px;
@@ -46,8 +42,12 @@ button {
     padding: 12px 30px;
     min-width: 100px;
     min-height: 45px;
+    border-radius: 8px;
     cursor: pointer;
-    url(../../../Downloads/ask-button.png)
+}
+
+button:hover {
+    background-color: #245b91;
 }
 
 .reply {

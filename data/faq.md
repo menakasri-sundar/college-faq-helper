@@ -27,3 +27,47 @@ Visitors may meet students in the visitor room from 4:00 pm to 6:00 pm on weeken
 ## Bonafide certificate
 Request a bonafide certificate at the college office.
 It is ready in two working days.
+
+# College FAQ Dataset
+
+## 1. Admission
+
+**Q: How can I apply for admission?**
+
+A: Students can apply for admission through the college admission process.
+
+**Q: What documents are required for admission?**
+
+A: Students generally need their academic certificates, transfer certificate, identification proof, and passport-size photographs.
+
+## 2. Academics
+
+**Q: Where can I find the academic timetable?**
+
+A: Students can check the academic timetable through the college notice board or official website.
+
+**Q: How can I know about examination dates?**
+
+A: Examination schedules are announced through official college notifications.
+
+## 3. Fees
+
+**Q: How can I pay my college fees?**
+
+A: Students can follow the fee payment instructions provided by the college administration.
+
+## 4. Placements
+
+**Q: How can I get placement information?**
+
+A: Students can contact the placement cell for information about placement opportunities.
+
+## 5. General Information
+
+**Q: Where can I find college announcements?**
+
+A: Students can check the official college website and notice board for announcements.
+
+**Q: Whom should I contact for college-related queries?**
+
+A: Students can contact the respective department or college administration.
